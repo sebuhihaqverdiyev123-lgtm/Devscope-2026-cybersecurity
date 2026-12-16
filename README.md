@@ -13,7 +13,7 @@ Layihə çərçivəsində 32,415 sətirlik sorğu məlumatlarını təmizlədim,
 🛠️ İstifadə olunan alətlər:
  * Microsoft Excel — məlumatların təmizlənməsi, faiz hesablamaları və infoqrafikanın hazırlanması;
  * Power BI Desktop — interaktiv analitik dashboard-un hazırlanması.
-Layihədə təqdim olunan bütün rəqəmlər yoxlanıla bilər. Təmizlənmiş dataset, Power BI (.pbix) faylı və hesablamalar GitHub üzərindən əlçatandır.
-https://github.com/sebuhihaqverdiyev123-lgtm/Devscope-2026-cybersecurity/new/main?readme=1
+Layihədə təqdim olunan bütün rəqəmlər yoxlanıla bilər. Təmizlənmiş dataset, Power BI (.pbix) faylı və hesablamalar GitHub üzərindən əlçatandır
+
 📌 Mənbə: Stack Overflow Developer Survey 2026 · ODbL 1.0
 #DataAnalytics #CyberSecurity #DevScope2026 #PowerBI #DataVisualization #MicrosoftExcel #StackOverflow #DeveloperSurvey
